@@ -1,0 +1,9 @@
+{
+  "name": "private-notifier",
+  "version": "1.0.0",
+  "main": "proxy_server.js",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "ws": "^8.14.0"
+  }
+}
